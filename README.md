@@ -1,7 +1,9 @@
 # DataChain
 Data Asset On-Chain Trading System
-This appears to be a conceptual outline for a blockchain-based platform enabling the trading of data as assets, leveraging AI for automation, quality control, and market efficiency.
+A conceptual outline for a blockchain-based platform enabling the trading of data as assets, leveraging AI for automation, quality control, and market efficiency.
+Core Idea: AI+区块链+云平台
 
+数据资产的交易记录在区块链上， AI自动买入用户零散上传的数字资产，归类以后存入云平台，打包批量卖给数据商，数据不公开，交易记录在区块链保证数据的唯一性和可溯源，从而建立一个高质量高效的数据市场
 # 数据资产链上交易平台立项说明
 
 ## 项目名称
